@@ -12,6 +12,7 @@
         "litecoin",
         "scrypt",
         "yespower",
+        "ghostrider",
         "lyra2re2"
     ],
     "homepage": "https://github.com/ukkeyHG/node-stratum-pool",
@@ -25,19 +26,18 @@
         "TheSeven"
     ],
     "main": "lib/index.js",
+    "gypfile": true,
     "repository": {
         "type": "git",
         "url": "https://github.com/ukkeyHG/node-stratum-pool.git"
     },
     "dependencies": {
-        "async": "^3.2.0",
-        "base58-native": "^0.1.4",
+        "async": "^3.2.6",
         "bchaddrjs": "^0.4.9",
-        "bignum": "^0.13.1",
         "bitcoinjs-lib": "^5.1.10",
-        "multi-hashing": "git://github.com/ukkeyHG/node-multi-hashing.git"
+        "bs58": "^5.0.0"
     },
     "engines": {
-        "node": ">=8.11"
+        "node": ">=18.0.0"
     }
 }
